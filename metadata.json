@@ -1,0 +1,5 @@
+{
+  "name": "AI Insider Daily",
+  "description": "An automated content aggregation dashboard that leverages Gemini 2.5 Flash to filter, analyze, and summarize high-quality AI business insights from RSS feeds, excluding technical tutorials.",
+  "requestFramePermissions": []
+}
